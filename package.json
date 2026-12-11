@@ -80,7 +80,13 @@
     "typedoc": "^0.28.20",
     "typedoc-material-theme": "^1.4.0",
     "typescript": "^5.5.0",
-    "vitest": "^2.0.0"
+    "vitest": "^4.1.12"
   },
-  "packageManager": "pnpm@10.6.5"
+  "packageManager": "pnpm@10.6.5",
+  "pnpm": {
+    "overrides": {
+      "@solana/web3.js>jayson": "^5.1.0",
+      "typedoc>minimatch": "^11.0.8"
+    }
+  }
 }
